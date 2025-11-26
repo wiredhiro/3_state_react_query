@@ -1,46 +1,70 @@
-# Getting Started with Create React App
+# React Query User List Example
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+このプロジェクトは **React Query（@tanstack/react-query）** を使用して、API からユーザーデータを取得し、ローディング状態・エラー状態・キャッシュ管理などを自動化するための学習用サンプルです。
 
-## Available Scripts
+## 📌 目的
 
-In the project directory, you can run:
+- useQuery の基本的な使い方を理解する
+- サーバーサイドデータ（Server State）の扱い方を学ぶ
+- API 取得のためのローディング・エラーハンドリングを簡潔に管理する
+- React Query のキャッシュ機能を体験する
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## 🚀 使用技術
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- React 18+
+- TypeScript
+- @tanstack/react-query
+- Fetch API（モックデータ取得）
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📁 ディレクトリ構成（簡易）
 
-### `npm run build`
+```
+src/
+ ├── App.tsx          // QueryClientProvider の設定
+ ├── UserList.tsx      // useQuery によるデータ取得
+ └── UserService.ts    // fetchUsers 関数（API ロジック）
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ▶ 実行方法
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### ① 依存関係のインストール
 
-### `npm run eject`
+```
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+### ② 開発サーバー起動
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+npm start
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+- ローカル: http://localhost:3000
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+---
 
-## Learn More
+## 🧠 React Query のポイント（このアプリで学べること）
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- `QueryClient` と `QueryClientProvider` のセットアップ
+- `useQuery` によるデータ取得とキャッシュ管理
+- ローディング・エラー UI の実装
+- データ取得ロジックの分離（UserService.ts）
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
+
+## 📚 参考リンク
+
+- React Query 公式: https://tanstack.com/query/latest
+- React 公式: https://react.dev/
+
+---
+
+## 📄 ライセンス
+
+This project is for learning purposes.

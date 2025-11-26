@@ -1,0 +1,6 @@
+// .eslintrc.json
+{
+  "rules": {
+    "spaced-comment": ["error", "always", { "exceptions": ["tanstack"] }]
+  }
+}
